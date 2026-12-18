@@ -1,0 +1,14 @@
+{
+  "events": [
+    {
+      "log10_energy_ev": 15.5,
+      "zenith_deg": 30,
+      "shielding_gcm2": 100
+    },
+    {
+      "log10_energy_ev": 18,
+      "zenith_deg": 45,
+      "shielding_gcm2": 500
+    }
+  ]
+}
